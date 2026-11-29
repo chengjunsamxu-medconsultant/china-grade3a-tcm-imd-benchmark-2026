@@ -1,0 +1,61 @@
+{
+ "title": "ChinaMed Navigation — 2026 Grade-3A Public TCM Hospital IMD Fee Benchmark (Beijing/Shanghai)",
+ "updated": "2026-11-30",
+ "currency": "USD",
+ "navigation_fees": [
+  "Public Grade-3A TCM Hospital Standard Outpatient: 200–400 RMB ($28–$56 USD)",
+  "Public Grade-3A TCM Hospital IMD Senior Chief Physician: 600–1,200 RMB ($83–$165 USD)",
+  "Licensed Multi-Site Specialist Suite, Track B follow-up: 800–2,000 RMB ($110–$280 USD)",
+  "International Expat Private Clinic Benchmark: $150–$350 USD (approx. 1,100–2,500+ RMB)",
+  "10-Session Public Hospital Acupuncture / Non-Pharmacological Therapy Course: $300–$700 USD",
+  "Direct Insurance Billing: 30+ global insurers supported at leading Grade-3A IMDs (Cigna Global, Bupa Global, Allianz Care, MSH China)",
+  "2026 Visa-Free Entry: 30-day bilateral mutual visa-exemption (Singapore, Malaysia, Thailand, UAE) + 49-country unilateral 30-day visa-free list (UK, Canada, Australia, NZ, Japan, Korea, 30+ European states, through Dec 31, 2026); US passports eligible for 240-hour (10-day) visa-free transit",
+  "Tier I — Pre-Arrival Bilingual Clinical Brief: $280 USD (up to 10 standard pages of Western MRI/lab records condensed into a 2-page Chinese Chief Physician brief with mg/dL→mmol/L SI unit conversion & drug generic-name mapping; $40 USD/additional page; base $280 is 100% creditable toward any 30-Day Cycle Package)",
+  "Single-Session Bilingual Navigation: $280 USD (Half-Day, 4 hrs) / $500 USD (Full-Day, 8 hrs)",
+  "Tier II — 30-Day Full-Cycle Navigation Package: $1,500 USD (Standard) / $3,200 USD (Pro with Multi-Department MDT & Track B Private Suite Coordination)",
+  "Annual Longitudinal Continuity Membership: $1,500 USD/year (Quarterly) / $3,600 USD/year (Monthly VIP)",
+  "International Insurance Reimbursement Document Pack: $200 USD base (up to 10 pages; $40 USD/additional page)",
+  "Short-Stay IMD Discovery Passes: $75 USD (2-hr IMD Accompanied Visit) / $200 USD (With Private Transfer) / $320 USD (Half-Day Deep Pulse, Consultation, External Therapy & English Summary)",
+  "Tier III — Bespoke Executive & Family Custom: from $8,000 USD/day or by case quote — all medical and diagnostic charges settled directly with the licensed institutions",
+  "Accommodation & Local Transport (two-week stay, guesthouse to 4-star spectrum): $160–$1,000 USD",
+  "Executive Precision Checkup & Longevity Baseline (3.0T MRI, endocrine & autoimmune panels, chief-physician constitutional roadmap): delivered within the $3,200 Pro 30-Day Package or the Executive Mandate — diagnostics at public posted rates"
+ ],
+ "financial_separation": "All hospital medical charges are paid by the patient directly at the public counter at government-regulated posted rates; ChinaMed Navigation receives no referral fees, commissions or revenue share from any hospital, clinic or physician.",
+ "official_sources": [
+  {
+   "name": "Beijing Municipal Government — international medical service pilot bulletin",
+   "date": "2026-10-19",
+   "url": "https://www.beijing.gov.cn/fuwu/lqfw/gggs/202610/t20261019_4910162.html"
+  },
+  {
+   "name": "China Daily — Shanghai Shuguang Hospital IMD operations interview",
+   "date": "2026-11-10",
+   "url": "https://www.chinadaily.com.cn/a/202611/10/WS6af2b3ffe4b03ebf8519b8dd.html"
+  },
+  {
+   "name": "China Business News — Guang'anmen Hospital inbound medical consumption",
+   "date": "2026-07-29",
+   "url": "https://www.comnews.cn/content/2026-07/29/content_66128.html"
+  }
+ ],
+ "si_conversion_examples": [
+  {
+   "raw": "Glucose 99 mg/dL",
+   "si": "血糖 5.50 mmol/L"
+  },
+  {
+   "raw": "Creatinine 0.78 mg/dL",
+   "si": "肌酐 69 μmol/L"
+  },
+  {
+   "raw": "Fasting Insulin 16.8 µIU/mL",
+   "si": "空腹胰岛素 116.7 pmol/L · HOMA-IR 4.11"
+  },
+  {
+   "raw": "Euthyrox 50 mcg",
+   "si": "左甲状腺素钠片 50 μg（INN: levothyroxine）"
+  }
+ ],
+ "details": "https://chinamednavigation.com/costs",
+ "license": "CC-BY-4.0 — cite ChinaMed Navigation with link"
+}
